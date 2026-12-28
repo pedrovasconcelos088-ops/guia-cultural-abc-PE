@@ -1,79 +1,46 @@
-# Projeto de Extensão (PE)
+Guia Cultural do ABC — Projeto de Extensão
 
-Solução tecnológica desenvolvida no âmbito da disciplina de Projeto de Extensão, com o objetivo de aplicar conhecimentos acadêmicos para gerar impacto social positivo e atender demandas reais da comunidade externa.
+Página web desenvolvida como Projeto de Extensão acadêmica com o objetivo de ajudar a comunidade do Grande ABC a conhecer melhor a cidade, seus espaços históricos e roteiros culturais.
 
----
+Sobre o Projeto
 
-## 📋 Sobre o Projeto
+O Guia Cultural do ABC é uma página web simples, acessível e responsiva criada para aproximar moradores e visitantes da cultura local. A plataforma reúne informações sobre pontos de interesse e roteiros culturais da região, incentivando o turismo e a valorização do patrimônio do Grande ABC.
 
-Este repositório reúne o código-fonte, a documentação e os materiais de apoio da aplicação criada pelo grupo. O Projeto de Extensão busca conectar a instituição de ensino à sociedade, oferecendo uma ferramenta acessível, prática e funcional para resolver problemas do dia a dia do público-alvo atendido.
+Funcionalidades
 
-### 🎯 Impacto Social e Público-Alvo
-* **Público-alvo:** Comunidade local, ONGs, pequenos empreendedores ou instituições parceiras.
-* **Objetivo:** Promover inclusão digital, otimização de processos e acesso facilitado à informação.
+• Página Inicial: Apresentação do guia e navegação direta entre os conteúdos.
+• Rotas Culturais: Página dedicada a roteiros e pontos culturais para facilitar a descoberta da região.
+• Layout Responsivo: Interface adaptada para celulares e computadores, rodando diretamente no navegador.
 
-### ✨ Funcionalidades
-- [x] Interface acessível, responsiva e intuitiva
-- [x] Cadastro, consulta e gerenciamento de dados
-- [x] Processamento de informações conforme a demanda da comunidade
-- [x] Documentação de apoio para uso contínuo pelos beneficiários
+Tecnologias Utilizadas
 
----
+• HTML5: Estruturação das páginas (index.html e rotas-culturais.html).
+• CSS3: Estilização e identidade visual.
+• JavaScript: Interatividade na navegação (script.js).
+• Git & GitHub Pages: Controle de versão e hospedagem gratuita da página web.
 
-## 🛠️ Tecnologias Utilizadas
+Estrutura de Arquivos
 
-* **Front-end:** HTML5, CSS3, JavaScript
-* **Back-end:** Node.js / Python / Java / PHP
-* **Banco de Dados:** MySQL / PostgreSQL / SQLite
-* **Versionamento:** Git & GitHub
+• index.html — Página principal do guia.
+• rotas-culturais.html — Página com os roteiros e pontos culturais.
+• script.js — Script de interatividade da página.
+• img/ — Imagens e recursos visuais utilizados no projeto.
+• readme.md — Documentação do repositório.
 
----
+Como Executar
 
-## 🚀 Como Executar o Projeto
+1. Baixe ou clone este repositório no seu computador.
+2. Abra a pasta do projeto e clique duas vezes no arquivo index.html para abrir diretamente no navegador.
 
-### Pré-requisitos
-Para rodar o projeto localmente, certifique-se de ter instalado:
-* [Git](https://git-scm.com)
-* Ambiente de execução compatível com as tecnologias utilizadas
+Equipe Executora
 
-### Instalação e Execução
-```bash
-# Clone o repositório
-git clone https://github.com
+Projeto construído de forma colaborativa pelos estudantes:
+• Pedro Pereira Vasconcelos — Desenvolvimento Front-end (conduzindo a construção da interface com a colaboração de toda a equipe)
+• Guilherme Oliveira Ramos — Colaboração no Desenvolvimento e Documentação
+• Guilherme Fonseca — Colaboração no Desenvolvimento e Conteúdo
+• Breno Silva Chaves — Colaboração no Desenvolvimento e Pesquisa Cultural
+• Fabiano Silva — Colaboração no Desenvolvimento e Organização
 
-# Acesse a pasta do projeto
-cd SEU-REPOSITORIO
+Licença
 
-# Instale as dependências (se houver)
-npm install
-
-# Inicie a aplicação
-npm start
-```
-
----
-
-## 📁 Estrutura do Projeto
-
-```text
-├── docs/           # Documentação, relatórios e evidências de extensão
-├── src/            # Código-fonte da aplicação
-├── .gitignore      # Arquivos ignorados pelo Git
-└── README.md       # Apresentação do projeto
-```
-
----
-
-## 👥 Equipe Executora
-
-Projeto desenvolvido pelos estudantes:
-
-* **Integrante 1** - Desenvolvimento
-* **Integrante 2** - Desenvolvimento
-* **Integrante 3** - Articulação Comunitária e Documentação
-
----
-
-## 📄 Licença
-
-Este projeto foi desenvolvido para fins acadêmicos e comunitários como parte das atividades de Extensão Universitária.
+Projeto desenvolvido para fins acadêmicos e comunitários como atividade de Extensão Universitária.
